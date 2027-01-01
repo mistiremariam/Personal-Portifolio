@@ -1,921 +1,290 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Certifications | Mistiremariam Girma</title>
-
-<link rel="stylesheet" href="../css/style.css">
-
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certifications | Mistiremariam Girma</title>
+  <meta name="description" content="Certificates and professional development of Mistiremariam Girma in engineering, space science, robotics, technology and leadership.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <script defer src="../js/script.js"></script>
 </head>
-
-
 <body>
 
-
-<!-- HEADER -->
-
+<!-- Navigation -->
 <header>
-
-<nav class="navbar">
-
-<ul class="nav-links">
-
-<li>
-<a href="../index.html">
-Home
-</a>
-</li>
-
-
-<li>
-<a href="../about/about.html">
-About
-</a>
-</li>
-
-
-<li>
-<a href="../projects/projects.html">
-Projects
-</a>
-</li>
-
-
-<li>
-<a href="certificates.html" class="active">
-Certificates
-</a>
-</li>
-
-
-<li>
-<a href="../contact/contact.html">
-Contact
-</a>
-</li>
-
-</ul>
-
-</nav>
-
+  <nav class="navbar">
+    <a href="../index.html" class="logo" aria-label="Mistiremariam Girma, home">
+      <span class="logo-mark">MG</span>
+      <span class="logo-text">Mistiremariam Girma<small>Mechanical Engineer</small></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../about/about.html">About</a></li>
+      <li><a href="../projects/projects.html">Projects</a></li>
+      <li><a href="../certificates/certificates.html" class="active" aria-current="page">Certificates</a></li>
+      <li><a href="../contact/contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Switch dark or light theme"><i class="fa-solid fa-moon"></i></button>
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </nav>
 </header>
 
-
-
-
-
-<main class="container fade-up">
-
-
-<section class="certificates-section">
-
-
-<h2>
-Certifications & Professional Development
-</h2>
-
-
-
-<p class="certificates-intro">
-
-A curated collection of my technical training,
-academic achievements, and professional development
-experiences across mechanical engineering,
-space science, robotics, technology, and leadership.
-
-</p>
-
-
-
-
-
-<!-- FILTER BUTTONS -->
-
-<div class="cert-filter">
-
-
-<button class="cert-btn active"
-onclick="filterCertificates('all')">
-All
-</button>
-
-
-<button class="cert-btn"
-onclick="filterCertificates('engineering')">
-Engineering
-</button>
-
-
-<button class="cert-btn"
-onclick="filterCertificates('space')">
-Space
-</button>
-
-
-<button class="cert-btn"
-onclick="filterCertificates('technology')">
-Technology
-</button>
-
-
-<button class="cert-btn"
-onclick="filterCertificates('leadership')">
-Leadership
-</button>
-
-
-</div>
-
-
-
-
-
-
-
-<!-- FEATURED CERTIFICATES -->
-
-<div class="cert-grid">
-
-
-
-
-
-<!-- SSGI -->
-
-<div class="cert-card show space">
-
-
-<i class="fas fa-rocket cert-icon"></i>
-
-
-<h3>
-Space Science & Geospatial Institute Training
-</h3>
-
-
-<p>
-
-Completed intensive training in space science,
-astrophysics, cosmology, rocket science,
-propulsion systems, spacecraft design,
-UAV technology, and GIS applications.
-
-</p>
-
-
-<iframe src="../assetss/SSGI.pdf"></iframe>
-
-
-<span class="cert-tag">
-Space Science
-</span>
-
-
-</div>
-
-
-<div class="extra-cert-card">
-
-<h3>
-Machine Learning Foundations — LinkedIn Learning
-</h3>
-
-
-<p>
-
-Completed LinkedIn Learning training in machine learning fundamentals,
-covering key concepts, algorithms, data-driven decision making,
-and practical applications of artificial intelligence.
-
-</p>
-
-
-<iframe src="../assetss/CertificateOfCompletion_Applied Machine Learning Algorithms.pdf"></iframe>
-
-
-</div>
-
-
-
-
-<!-- Abugida -->
-
-<div class="cert-card show engineering">
-
-
-<i class="fas fa-robot cert-icon"></i>
-
-
-<h3>
-Abugida Robotics Internship
-</h3>
-
-
-<p>
-
-Recognized for contributions during my robotics
-internship, supporting engineering activities,
-team collaboration, and innovation-driven projects.
-
-</p>
-
-
-<iframe src="../assetss/Abugida.pdf"></iframe>
-
-
-<span class="cert-tag">
-Robotics
-</span>
-
-
-</div>
-
-
-
-
-
-
-
-<!-- HVAC -->
-
-<div class="cert-card show engineering">
-
-
-<i class="fas fa-building cert-icon"></i>
-
-
-<h3>
-HVAC Design Certification — ESME
-</h3>
-
-
-<p>
-
-Professional training in Heating, Ventilation,
-and Air Conditioning systems, including
-energy efficiency and sustainable building design.
-
-</p>
-
-
-<iframe src="../assetss/HVAC_Certificate.pdf"></iframe>
-
-
-<span class="cert-tag">
-Mechanical Engineering
-</span>
-
-
-</div>
-
-
-<div class="extra-cert-card">
-
-<h3>
-MATLAB Training Certificate
-</h3>
-
-
-<p>
-
-Completed MATLAB training focused on numerical computing,
-data analysis, visualization, and engineering applications
-for modeling and simulation.
-
-</p>
-
-
-<iframe src="../assetss/CertificateOfCompletion_Learning MATLAB.pdf"></iframe>
-
-
-</div>
-
-
-
-
-<!-- YYAS -->
-
-<div class="cert-card show leadership">
-
-
-<i class="fas fa-globe-africa cert-icon"></i>
-
-
-<h3>
-Yale Young African Scholars (YYAS)
-</h3>
-
-
-<p>
-
-Participated in an intensive academic and
-leadership program developing research,
-critical thinking, collaboration,
-and global perspectives.
-
-</p>
-
-
-<iframe src="../assetss/YYAS certificate.pdf"></iframe>
-
-
-<span class="cert-tag">
-Leadership
-</span>
-
-
-</div>
-
-
-
-
-
-
-
-<!-- Python -->
-
-<div class="cert-card show technology">
-
-
-<i class="fas fa-code cert-icon"></i>
-
-
-<h3>
-Python Programming & Data Science — INFNOVA
-</h3>
-
-
-<p>
-
-Completed hands-on training in Python programming,
-data analysis, visualization, and computational
-problem-solving.
-
-</p>
-
-
-<iframe src="../assetss/Mistiremariam Getahun Girma (1).pdf"></iframe>
-
-
-<span class="cert-tag">
-Programming
-</span>
-
-
-</div>
-
-
-
-
-
-
-
-<!-- Cybersecurity -->
-
-<div class="cert-card show technology">
-
-
-<i class="fas fa-shield-halved cert-icon"></i>
-
-
-<h3>
-Cybersecurity Fundamentals — ADB Institute
-</h3>
-
-
-<p>
-
-Completed training in cybersecurity fundamentals,
-digital safety, risk management,
-and secure technology practices.
-
-</p>
-
-
-<iframe src="../assetss/Mistiremariam-Girma–Cybersecurity–Cybersecurity–ADBI-E-Learning.pdf"></iframe>
-
-
-<span class="cert-tag">
-Cybersecurity
-</span>
-
-
-</div>
-
-
-
-
-
-
-
-<!-- AI -->
-
-<div class="cert-card show technology">
-
-
-<i class="fas fa-brain cert-icon"></i>
-
-
-<h3>
-AI & Career Empowerment — University of Maryland
-</h3>
-
-
-<p>
-
-Explored artificial intelligence applications
-and strategies for applying AI skills
-to future career development.
-
-</p>
-
-
-<iframe src="../assetss/ai-and-career-empowerment-mistiremariam-girma.pdf"></iframe>
-
-
-<span class="cert-tag">
-Artificial Intelligence
-</span>
-
-
-</div>
-
-
-
-
-
-
-
-<!-- IASC -->
-
-<div class="cert-card show space">
-
-
-<i class="fas fa-satellite cert-icon"></i>
-
-
-<h3>
-International Astronomical Search Collaboration
-</h3>
-
-
-<p>
-
-Participated in astronomical data analysis
-activities to identify and track near-Earth
-objects through international collaboration.
-
-</p>
-
-
-<iframe src="../assetss/International Astronomical Search Collaboration.pdf"></iframe>
-
-
-<span class="cert-tag">
-Astronomy
-</span>
-
-
-</div>
-
-
-
-
-
-
-
-<!-- ESSS -->
-
-<div class="cert-card show space">
-
-
-<i class="fas fa-star cert-icon"></i>
-
-
-<h3>
-ESSS General Assembly Presentation
-</h3>
-
-
-<p>
-
-Presented youth-focused sessions on aerospace
-innovation, artificial intelligence applications
-in astronomy, and space science.
-
-</p>
-
-
-<iframe src="../assetss/MISTIREMARIAM GETHAUN.pdf"></iframe>
-
-
-<span class="cert-tag">
-Space Outreach
-</span>
-
-
-</div>
-
-
-
-
-
-
-
-<!-- UNECA -->
-
-<div class="cert-card show technology">
-
-
-<i class="fas fa-lightbulb cert-icon"></i>
-
-
-<h3>
-UNECA / ITU Innovation Program
-</h3>
-
-
-<p>
-
-Completed innovation-focused training involving
-coding, teamwork, design thinking,
-and technology-driven solutions.
-
-</p>
-
-
-<iframe src="../assetss/Mistiremariam.pdf"></iframe>
-
-
-<span class="cert-tag">
-Innovation
-</span>
-
-
-</div>
-
-
-
-
-</div>
-
-
-
-
-
-
-
-
-
-<!-- ==============================
-     VIEW ALL CERTIFICATES
-================================ -->
-
-
-<details class="all-certificates">
-
-
-<summary>
-
-<i class="fas fa-folder-open"></i>
-
-&nbsp;
-View All Certificates & Achievements
-
-</summary>
-
-
-
-
-
-<div class="extra-cert-grid">
-
-
-
-
-
-<div class="extra-cert-card">
-
-<h3>
-Annotate+ Data Annotation & AI Fundamentals
-</h3>
-
-
-<p>
-
-Hands-on AI and data labeling training,
-building foundational knowledge in machine
-learning datasets.
-
-</p>
-
-
-<iframe src="../assetss/AnnotatePlus_Certificate.pdf"></iframe>
-
-</div>
-
-
-
-
-
-
-<div class="extra-cert-card">
-
-<h3>
-International Astronomy & Astrophysics Competition
-</h3>
-
-
-<p>
-
-Recognized for participation in astronomy
-and astrophysics activities demonstrating
-scientific curiosity and analytical thinking.
-
-</p>
-
-
-<iframe src="../assetss/Certificate-QR-2025-FEE2171D35F-00fc065888a1012c853e8796b320bea6.pdf"></iframe>
-
-</div>
-
-
-
-
-
-
-
-<div class="extra-cert-card">
-
-<h3>
-Canva Design Certifications
-</h3>
-
-
-<p>
-
-Completed Canva Essentials and Canva for Work
-training for digital design and communication.
-
-</p>
-
-
-<iframe src="../assetss/mistiremariam-girma-canva-for-work-certificate.pdf"></iframe>
-
-</div>
-
-
-
-
-
-
-
-<div class="extra-cert-card">
-
-<h3>
-Lex:Lead International Essay Competition
-</h3>
-
-
-<p>
-
-Participated in an international essay competition
-focused on law, inclusion, and sustainable development.
-
-</p>
-
-
-<iframe src="../assetss/Lex lead.pdf"></iframe>
-
-</div>
-
-
-
-
-
-
-
-<div class="extra-cert-card">
-
-<h3>
-Human Rights Training — CARD
-</h3>
-
-
-<p>
-
-Training focused on human rights,
-democracy, youth participation,
-and civic engagement.
-
-</p>
-
-
-<iframe src="../assetss/CARD.pdf"></iframe>
-
-</div>
-
-
-
-
-
-
-
-<div class="extra-cert-card">
-
-<h3>
-Introduction to Aviation Leasing — IALTA
-</h3>
-
-
-<p>
-
-Covered aircraft financing, leasing structures,
-and aviation industry practices.
-
-</p>
-
-
-<iframe src="../assetss/Mistiremariam-Girma–Introduction-to-Aviation-Leasing–IALTA-Course-Certificate–IALTA.pdf"></iframe>
-
-</div>
-
-
-
-
-
-
-
-<div class="extra-cert-card">
-
-<h3>
-e-Safe Girls Certificate
-</h3>
-
-
-<p>
-
-Digital safety training focused on cybersecurity
-awareness and responsible digital citizenship.
-
-</p>
-
-
-<iframe src="../assetss/e-Safe.pdf"></iframe>
-
-</div>
-
-
-
-
-
-
-
-<div class="extra-cert-card">
-
-<h3>
-Goi Peace Foundation Essay Competition
-</h3>
-
-
-<p>
-
-International writing competition exploring
-social values and global perspectives.
-
-</p>
-
-
-<iframe src="../assetss/photo_2025-06-16_17-11-56.pdf"></iframe>
-
-</div>
-
-
-
-
-
-
-
-<div class="extra-cert-card">
-
-<h3>
-UNECA 60th Anniversary School Innovation Contest
-</h3>
-
-
-<p>
-
-Recognized for youth-led innovation activities
-addressing sustainable development challenges.
-
-</p>
-
-
-<iframe src="../assetss/UN @60_cropped.pdf"></iframe>
-
-</div>
-
-
-
-
-
-
-</div>
-
-
-</details>
-
-
-
-
-
+<main class="container">
+
+<!-- PAGE HEADER -->
+<section class="page-hero fade-up">
+  <p class="eyebrow">Achievements</p>
+  <h1>Certifications &amp; <span>Professional Development</span></h1>
+  <p>A curated collection of my technical training, academic achievements, and professional development experiences across mechanical engineering, space science, robotics, technology, and leadership.</p>
+  <div class="hero-stats">
+    <div class="stat"><b data-count="22">22</b><span>Certificates</span></div>
+    <div class="stat"><b data-count="4">4</b><span>Honours &amp; awards</span></div>
+    <div class="stat"><b data-count="4">4</b><span>Fields</span></div>
+  </div>
 </section>
 
 
+<section class="plain certificates-section">
+
+  <!-- FILTERS + SEARCH -->
+  <div class="toolbar reveal">
+    <div class="chips" role="group" aria-label="Filter certificates">
+      <button class="chip cert-btn active" data-filter="all">All <span class="count"></span></button>
+      <button class="chip cert-btn" data-filter="engineering">Engineering <span class="count"></span></button>
+      <button class="chip cert-btn" data-filter="space">Space <span class="count"></span></button>
+      <button class="chip cert-btn" data-filter="technology">Technology <span class="count"></span></button>
+      <button class="chip cert-btn" data-filter="leadership">Leadership <span class="count"></span></button>
+    </div>
+    <label class="search">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input type="search" id="certSearch" placeholder="Search certificates…" aria-label="Search certificates">
+    </label>
+  </div>
+
+  <!-- FEATURED CERTIFICATES -->
+  <div class="cert-grid">
+    <article class="cert-card engineering" data-tilt>
+      <div class="cert-top"><span class="cert-icon"><i class="fas fa-cube"></i></span><span class="cert-tag">CAD · Dassault Systèmes</span></div>
+      <h3>SolidWorks Design Associate (CSWA)</h3>
+      <p>Certified by Dassault Systèmes in December 2026 for core SolidWorks skills in 3D part and assembly modelling.</p>
+      <a class="btn secondary small" href="../contact/contact.html"><i class="fa-regular fa-envelope"></i> Ask for a copy</a>
+    </article>
+    <article class="cert-card space" data-tilt>
+      <div class="cert-top"><span class="cert-icon"><i class="fas fa-rocket"></i></span><span class="cert-tag">Space Science</span></div>
+      <h3>Space Science &amp; Geospatial Institute Training</h3>
+      <p>Completed intensive training in space science, astrophysics, cosmology, rocket science, propulsion systems, spacecraft design, UAV technology, and GIS applications.</p>
+      <button class="btn secondary small" data-pdf="../assetss/SSGI.pdf"><i class="fa-regular fa-file-pdf"></i> View certificate</button>
+    </article>
+    <article class="cert-card technology" data-tilt>
+      <div class="cert-top"><span class="cert-icon"><i class="fas fa-chart-simple"></i></span><span class="cert-tag">Machine Learning</span></div>
+      <h3>Machine Learning Foundations — LinkedIn Learning</h3>
+      <p>Completed LinkedIn Learning training in machine learning fundamentals, covering key concepts, algorithms, data-driven decision making, and practical applications of artificial intelligence.</p>
+      <button class="btn secondary small" data-pdf="../assetss/CertificateOfCompletion_Applied Machine Learning Algorithms.pdf"><i class="fa-regular fa-file-pdf"></i> View certificate</button>
+    </article>
+    <article class="cert-card engineering" data-tilt>
+      <div class="cert-top"><span class="cert-icon"><i class="fas fa-robot"></i></span><span class="cert-tag">Robotics</span></div>
+      <h3>Abugida Robotics Internship</h3>
+      <p>Recognized for contributions during my robotics internship, supporting engineering activities, team collaboration, and innovation-driven projects.</p>
+      <button class="btn secondary small" data-pdf="../assetss/Abugida.pdf"><i class="fa-regular fa-file-pdf"></i> View certificate</button>
+    </article>
+    <article class="cert-card engineering" data-tilt>
+      <div class="cert-top"><span class="cert-icon"><i class="fas fa-building"></i></span><span class="cert-tag">Mechanical Engineering</span></div>
+      <h3>HVAC Design Certification — ESME</h3>
+      <p>Professional training in Heating, Ventilation, and Air Conditioning systems, including energy efficiency and sustainable building design.</p>
+      <button class="btn secondary small" data-pdf="../assetss/HVAC_Certificate.pdf"><i class="fa-regular fa-file-pdf"></i> View certificate</button>
+    </article>
+    <article class="cert-card engineering technology" data-tilt>
+      <div class="cert-top"><span class="cert-icon"><i class="fas fa-square-root-variable"></i></span><span class="cert-tag">MATLAB</span></div>
+      <h3>MATLAB Training Certificate</h3>
+      <p>Completed MATLAB training focused on numerical computing, data analysis, visualization, and engineering applications for modeling and simulation.</p>
+      <button class="btn secondary small" data-pdf="../assetss/CertificateOfCompletion_Learning MATLAB.pdf"><i class="fa-regular fa-file-pdf"></i> View certificate</button>
+    </article>
+    <article class="cert-card leadership" data-tilt>
+      <div class="cert-top"><span class="cert-icon"><i class="fas fa-globe-africa"></i></span><span class="cert-tag">Leadership</span></div>
+      <h3>Yale Young African Scholars (YYAS)</h3>
+      <p>Participated in an intensive academic and leadership program developing research, critical thinking, collaboration, and global perspectives.</p>
+      <button class="btn secondary small" data-pdf="../assetss/YYAS certificate.pdf"><i class="fa-regular fa-file-pdf"></i> View certificate</button>
+    </article>
+    <article class="cert-card technology" data-tilt>
+      <div class="cert-top"><span class="cert-icon"><i class="fas fa-code"></i></span><span class="cert-tag">Programming</span></div>
+      <h3>Python Programming &amp; Data Science — INFNOVA</h3>
+      <p>Completed hands-on training in Python programming, data analysis, visualization, and computational problem-solving.</p>
+      <button class="btn secondary small" data-pdf="../assetss/Mistiremariam Getahun Girma (1).pdf"><i class="fa-regular fa-file-pdf"></i> View certificate</button>
+    </article>
+    <article class="cert-card technology" data-tilt>
+      <div class="cert-top"><span class="cert-icon"><i class="fas fa-shield-halved"></i></span><span class="cert-tag">Cybersecurity</span></div>
+      <h3>Cybersecurity Fundamentals — ADB Institute</h3>
+      <p>Completed training in cybersecurity fundamentals, digital safety, risk management, and secure technology practices.</p>
+      <button class="btn secondary small" data-pdf="../assetss/Mistiremariam-Girma–Cybersecurity–Cybersecurity–ADBI-E-Learning.pdf"><i class="fa-regular fa-file-pdf"></i> View certificate</button>
+    </article>
+    <article class="cert-card technology" data-tilt>
+      <div class="cert-top"><span class="cert-icon"><i class="fas fa-brain"></i></span><span class="cert-tag">Artificial Intelligence</span></div>
+      <h3>AI &amp; Career Empowerment — University of Maryland</h3>
+      <p>Explored artificial intelligence applications and strategies for applying AI skills to future career development.</p>
+      <button class="btn secondary small" data-pdf="../assetss/ai-and-career-empowerment-mistiremariam-girma.pdf"><i class="fa-regular fa-file-pdf"></i> View certificate</button>
+    </article>
+    <article class="cert-card space" data-tilt>
+      <div class="cert-top"><span class="cert-icon"><i class="fas fa-satellite"></i></span><span class="cert-tag">Astronomy</span></div>
+      <h3>International Astronomical Search Collaboration</h3>
+      <p>Participated in astronomical data analysis activities to identify and track near-Earth objects through international collaboration.</p>
+      <button class="btn secondary small" data-pdf="../assetss/International Astronomical Search Collaboration.pdf"><i class="fa-regular fa-file-pdf"></i> View certificate</button>
+    </article>
+    <article class="cert-card space" data-tilt>
+      <div class="cert-top"><span class="cert-icon"><i class="fas fa-star"></i></span><span class="cert-tag">Space Outreach</span></div>
+      <h3>ESSS General Assembly Presentation</h3>
+      <p>Presented youth-focused sessions on aerospace innovation, artificial intelligence applications in astronomy, and space science.</p>
+      <button class="btn secondary small" data-pdf="../assetss/MISTIREMARIAM GETHAUN.pdf"><i class="fa-regular fa-file-pdf"></i> View certificate</button>
+    </article>
+    <article class="cert-card technology" data-tilt>
+      <div class="cert-top"><span class="cert-icon"><i class="fas fa-lightbulb"></i></span><span class="cert-tag">Innovation</span></div>
+      <h3>UNECA / ITU Innovation Program</h3>
+      <p>Completed innovation-focused training involving coding, teamwork, design thinking, and technology-driven solutions.</p>
+      <button class="btn secondary small" data-pdf="../assetss/Mistiremariam.pdf"><i class="fa-regular fa-file-pdf"></i> View certificate</button>
+    </article>
+  </div>
+
+  <div class="empty-state" id="certEmpty">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <p>No featured certificates match. Try another word, or open the full list below.</p>
+  </div>
+
+
+  <!-- HONOURS & AWARDS -->
+  <div class="section-head reveal" style="margin-top:70px">
+    <p class="eyebrow">Recognition</p>
+    <h2>Honours &amp; Awards</h2>
+  </div>
+  <div class="awards-grid stagger">
+    <article class="cert-card" data-tilt>
+      <div class="cert-top"><span class="cert-icon"><i class="fas fa-medal"></i></span><span class="cert-tag">Nov 2026 · TİKA</span></div>
+      <h3>CezeriFest 2026 Silver Award (Second Place)</h3>
+      <p>Runner-up in the <em>Design for Better Cities</em> design and 3D printing competition, for TactiRamp &amp; OmniGrip, a modular accessibility solution.</p>
+      <a class="btn secondary small" href="https://lnkd.in/p/eez8_tJF" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i> See the post</a>
+      <a class="btn secondary small" href="https://lnkd.in/p/dg6p-3mu" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i> More</a>
+      <a class="btn secondary small" href="https://lnkd.in/p/d6xNWysv" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i> More</a>
+    </article>
+    <article class="cert-card" data-tilt>
+      <div class="cert-top"><span class="cert-icon"><i class="fas fa-certificate"></i></span><span class="cert-tag">Nov 2026 · AAU CTBE</span></div>
+      <h3>Certificate of Recognition</h3>
+      <p>Awarded by Addis Ababa University, College of Technology and Built Environment, for outstanding representation at CezeriFest 2026.</p>
+    </article>
+    <article class="cert-card" data-tilt>
+      <div class="cert-top"><span class="cert-icon"><i class="fas fa-trophy"></i></span><span class="cert-tag">Sep 2025 · Abugida Robotics</span></div>
+      <h3>Best Intern Award</h3>
+      <p>For contributions to student project development and practical robotics training.</p>
+    </article>
+    <article class="cert-card" data-tilt>
+      <div class="cert-top"><span class="cert-icon"><i class="fas fa-video"></i></span><span class="cert-tag">Nov 2025 · CNN Academy</span></div>
+      <h3>CNN Academy Global South: Competitive Selection</h3>
+      <p>Selected from 13,000 applicants based on a documentary storytelling submission addressing period poverty in Ethiopia, as one of 6 participants in the fully funded simulation week.</p>
+      <a class="btn secondary small" href="https://www.instagram.com/p/DR1J_TnEt15/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> See the post</a>
+    </article>
+  </div>
+
+
+  <!-- VIEW ALL CERTIFICATES -->
+  <details class="all-certificates reveal">
+    <summary><i class="fas fa-folder-open"></i> View All Certificates &amp; Achievements <i class="fa-solid fa-chevron-down chev"></i></summary>
+    <div class="extra-cert-grid">
+    <article class="cert-card" data-tilt>
+      <div class="cert-top"><span class="cert-icon"><i class="fas fa-tags"></i></span><span class="cert-tag">AI</span></div>
+      <h3>Annotate+ Data Annotation &amp; AI Fundamentals</h3>
+      <p>Hands-on AI and data labeling training, building foundational knowledge in machine learning datasets.</p>
+      <button class="btn secondary small" data-pdf="../assetss/AnnotatePlus_Certificate.pdf"><i class="fa-regular fa-file-pdf"></i> View certificate</button>
+    </article>
+    <article class="cert-card" data-tilt>
+      <div class="cert-top"><span class="cert-icon"><i class="fas fa-meteor"></i></span><span class="cert-tag">Astronomy</span></div>
+      <h3>International Astronomy &amp; Astrophysics Competition</h3>
+      <p>Recognized for participation in astronomy and astrophysics activities demonstrating scientific curiosity and analytical thinking.</p>
+      <button class="btn secondary small" data-pdf="../assetss/Certificate-QR-2025-FEE2171D35F-00fc065888a1012c853e8796b320bea6.pdf"><i class="fa-regular fa-file-pdf"></i> View certificate</button>
+    </article>
+    <article class="cert-card" data-tilt>
+      <div class="cert-top"><span class="cert-icon"><i class="fas fa-palette"></i></span><span class="cert-tag">Design</span></div>
+      <h3>Canva Design Certifications</h3>
+      <p>Completed Canva Essentials and Canva for Work training for digital design and communication.</p>
+      <button class="btn secondary small" data-pdf="../assetss/mistiremariam-girma-canva-for-work-certificate.pdf"><i class="fa-regular fa-file-pdf"></i> View certificate</button>
+    </article>
+    <article class="cert-card" data-tilt>
+      <div class="cert-top"><span class="cert-icon"><i class="fas fa-scale-balanced"></i></span><span class="cert-tag">Writing</span></div>
+      <h3>Lex:Lead International Essay Competition</h3>
+      <p>Participated in an international essay competition focused on law, inclusion, and sustainable development.</p>
+      <button class="btn secondary small" data-pdf="../assetss/Lex lead.pdf"><i class="fa-regular fa-file-pdf"></i> View certificate</button>
+    </article>
+    <article class="cert-card" data-tilt>
+      <div class="cert-top"><span class="cert-icon"><i class="fas fa-hand-holding-heart"></i></span><span class="cert-tag">Civic</span></div>
+      <h3>Human Rights Training — CARD</h3>
+      <p>Training focused on human rights, democracy, youth participation, and civic engagement.</p>
+      <button class="btn secondary small" data-pdf="../assetss/CARD.pdf"><i class="fa-regular fa-file-pdf"></i> View certificate</button>
+    </article>
+    <article class="cert-card" data-tilt>
+      <div class="cert-top"><span class="cert-icon"><i class="fas fa-plane-departure"></i></span><span class="cert-tag">Aviation</span></div>
+      <h3>Introduction to Aviation Leasing — IALTA</h3>
+      <p>Covered aircraft financing, leasing structures, and aviation industry practices.</p>
+      <button class="btn secondary small" data-pdf="../assetss/Mistiremariam-Girma–Introduction-to-Aviation-Leasing–IALTA-Course-Certificate–IALTA.pdf"><i class="fa-regular fa-file-pdf"></i> View certificate</button>
+    </article>
+    <article class="cert-card" data-tilt>
+      <div class="cert-top"><span class="cert-icon"><i class="fas fa-user-shield"></i></span><span class="cert-tag">Digital Safety</span></div>
+      <h3>e-Safe Girls Certificate</h3>
+      <p>Digital safety training focused on cybersecurity awareness and responsible digital citizenship.</p>
+      <button class="btn secondary small" data-pdf="../assetss/e-Safe.pdf"><i class="fa-regular fa-file-pdf"></i> View certificate</button>
+    </article>
+    <article class="cert-card" data-tilt>
+      <div class="cert-top"><span class="cert-icon"><i class="fas fa-dove"></i></span><span class="cert-tag">Writing</span></div>
+      <h3>Goi Peace Foundation Essay Competition</h3>
+      <p>International writing competition exploring social values and global perspectives.</p>
+      <button class="btn secondary small" data-pdf="../assetss/photo_2025-06-16_17-11-56.pdf"><i class="fa-regular fa-file-pdf"></i> View certificate</button>
+    </article>
+    <article class="cert-card" data-tilt>
+      <div class="cert-top"><span class="cert-icon"><i class="fas fa-award"></i></span><span class="cert-tag">Innovation</span></div>
+      <h3>UNECA 60th Anniversary School Innovation Contest</h3>
+      <p>Recognized for youth-led innovation activities addressing sustainable development challenges.</p>
+      <button class="btn secondary small" data-pdf="../assetss/UN @60_cropped.pdf"><i class="fa-regular fa-file-pdf"></i> View certificate</button>
+    </article>
+    </div>
+  </details>
+
+</section>
+
 </main>
 
-
-
-
-
-
+<!-- Footer -->
 <footer>
-
-<p>
-© 2026 Mistiremariam Girma | All Rights Reserved
-</p>
-
+  <div class="footer-grid">
+    <div>
+      <h4>Mistiremariam Girma</h4>
+      <p>Mechanical Engineering student at Addis Ababa University, designing intelligent systems for a sustainable future.</p>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/mistiremariam-girma-91875a18a/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://github.com/mistiremariam" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="mailto:mistiremariamgirma@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="../about/about.html">About</a></li>
+        <li><a href="../projects/projects.html">Projects</a></li>
+        <li><a href="../certificates/certificates.html">Certificates</a></li>
+        <li><a href="../contact/contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Get in touch</h4>
+      <ul>
+        <li><a href="mailto:mistiremariamgirma@gmail.com">mistiremariamgirma@gmail.com</a></li>
+        <li>Addis Ababa, Ethiopia</li>
+        <li>Open to opportunities</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; <span data-year>2026</span> Mistiremariam Girma | Mechanical Engineering Portfolio</span>
+    <span>Designed and built by Mistiremariam Girma</span>
+  </div>
 </footer>
 
-
-
-
-
-
-
-<script>
-
-
-function filterCertificates(category){
-
-
-let cards =
-document.querySelectorAll(".cert-card");
-
-
-let buttons =
-document.querySelectorAll(".cert-btn");
-
-
-
-buttons.forEach(btn=>{
-
-btn.classList.remove("active");
-
-});
-
-
-
-event.target.classList.add("active");
-
-
-
-cards.forEach(card=>{
-
-
-card.classList.remove("show");
-
-
-
-if(category==="all" ||
-card.classList.contains(category)){
-
-
-card.classList.add("show");
-
-
-}
-
-
-});
-
-
-}
-
-
-
-</script>
-
-
-
-
 </body>
-
 </html>

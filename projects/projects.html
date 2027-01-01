@@ -1,1261 +1,472 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
   <title>Projects | Mistiremariam Girma</title>
-
+  <meta name="description" content="Engineering projects by Mistiremariam Girma: robotics, aerospace, HVAC, manufacturing, sustainability, software and STEM leadership.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="../css/style.css">
-
-  <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
-
-  <style>
-
-    /* =========================
-       PROJECT FILTERS
-    ========================== */
-
-    .filter-bar {
-      display:flex;
-      flex-wrap:wrap;
-      gap:12px;
-      margin:30px 0;
-    }
-
-
-    .filter-btn {
-
-      background:#f3e1d2;
-      color:#563712;
-
-      border:none;
-      padding:10px 18px;
-
-      border-radius:25px;
-
-      cursor:pointer;
-
-      font-weight:600;
-
-      transition:.3s;
-    }
-
-
-    .filter-btn:hover,
-    .filter-btn.active {
-
-      background:#563712;
-      color:white;
-
-    }
-
-
-
-    /* =========================
-       PROJECT CARDS
-    ========================== */
-
-    .projects {
-
-      display:grid;
-
-      grid-template-columns:
-      repeat(auto-fit,minmax(320px,1fr));
-
-      gap:30px;
-
-    }
-
-
-    .project-card {
-
-      display:none;
-
-      background:#fffaf5;
-
-      padding:25px;
-
-      border-radius:20px;
-
-      box-shadow:
-      0 8px 25px rgba(86,55,18,.12);
-
-      transition:.3s;
-
-    }
-
-
-    .project-card:hover {
-
-      transform:translateY(-8px);
-
-    }
-
-
-    .project-card.show {
-
-      display:block;
-
-    }
-
-
-
-    .project-card h3 {
-
-      color:#563712;
-
-      margin-bottom:15px;
-
-    }
-
-
-
-    .project-card p,
-    .project-card li {
-
-      line-height:1.7;
-
-      color:#444;
-
-    }
-
-
-
-    .project-card ul {
-
-      padding-left:20px;
-
-    }
-
-
-
-    /* =========================
-       PROJECT IMAGES
-    ========================== */
-
-
-    .project-image {
-
-      width:100%;
-
-      height:220px;
-
-      object-fit:cover;
-
-      border-radius:15px;
-
-      margin-bottom:15px;
-
-    }
-
-
-
-    /* =========================
-       TAGS
-    ========================== */
-
-    .project-tags {
-
-      margin-top:20px;
-
-    }
-
-
-    .project-tag {
-
-      display:inline-block;
-
-      background:#ead2bd;
-
-      color:#563712;
-
-      padding:6px 12px;
-
-      border-radius:20px;
-
-      font-size:.85rem;
-
-      margin:4px;
-
-    }
-
-
-
-    /* =========================
-       SLIDESHOW
-    ========================== */
-
-    .slideshow-container {
-
-      position:relative;
-
-      overflow:hidden;
-
-      border-radius:15px;
-
-      margin-bottom:15px;
-
-    }
-
-
-    .slides {
-
-      display:none;
-
-    }
-
-
-    .slides img {
-
-      width:100%;
-
-      height:220px;
-
-      object-fit:cover;
-
-    }
-
-
-    .prev,
-    .next {
-
-      position:absolute;
-
-      top:50%;
-
-      transform:translateY(-50%);
-
-      background:rgba(86,55,18,.7);
-
-      color:white;
-
-      padding:8px 12px;
-
-      border-radius:50%;
-
-      cursor:pointer;
-
-    }
-
-
-    .next {
-
-      right:10px;
-
-    }
-
-
-    .prev {
-
-      left:10px;
-
-    }
-
-
-  </style>
-
+  <script defer src="../js/script.js"></script>
 </head>
-
-
 <body>
 
-
+<!-- Navigation -->
 <header>
-
-<nav class="navbar">
-
-<ul class="nav-links">
-
-<li>
-<a href="../index.html">
-Home
-</a>
-</li>
-
-
-<li>
-<a href="../about/about.html">
-About
-</a>
-</li>
-
-
-<li>
-<a href="../projects/projects.html" class="active">
-Projects
-</a>
-</li>
-
-
-<li>
-<a href="../certificates/certificates.html">
-Certificates
-</a>
-</li>
-
-
-<li>
-<a href="../contact/contact.html">
-Contact
-</a>
-</li>
-
-
-</ul>
-
-</nav>
-
+  <nav class="navbar">
+    <a href="../index.html" class="logo" aria-label="Mistiremariam Girma, home">
+      <span class="logo-mark">MG</span>
+      <span class="logo-text">Mistiremariam Girma<small>Mechanical Engineer</small></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../about/about.html">About</a></li>
+      <li><a href="../projects/projects.html" class="active" aria-current="page">Projects</a></li>
+      <li><a href="../certificates/certificates.html">Certificates</a></li>
+      <li><a href="../contact/contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Switch dark or light theme"><i class="fa-solid fa-moon"></i></button>
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </nav>
 </header>
 
-
-
-
-<main class="container fade-up">
-
-
-<section>
-
-
-<h2>
-Engineering Projects & Technical Portfolio
-</h2>
-
-
-<p>
-A collection of my engineering designs, robotics research,
-sustainability initiatives, software projects, and STEM
-engagement activities.
-</p>
-
-
-
-
-<div class="filter-bar">
-
-
-<button class="filter-btn active"
-onclick="filterSelection('all')">
-All
-</button>
-
-
-<button class="filter-btn"
-onclick="filterSelection('engineering')">
-Engineering
-</button>
-
-
-<button class="filter-btn"
-onclick="filterSelection('robotics')">
-Robotics & AI
-</button>
-
-
-<button class="filter-btn"
-onclick="filterSelection('space')">
-Space
-</button>
-
-
-<button class="filter-btn"
-onclick="filterSelection('sustainability')">
-Sustainability
-</button>
-
-
-<button class="filter-btn"
-onclick="filterSelection('tech')">
-Software
-</button>
-
-
-<button class="filter-btn"
-onclick="filterSelection('leadership')">
-Leadership
-</button>
-
-
-</div>
-
-
-
-
-
-<div class="projects">
-
-
-
-<!-- =========================
-     ROBOTICS
-========================= -->
-
-
-<div class="project-card robotics engineering show">
-
-
-<h3>
-<i class="fas fa-robot"></i>
-Waste Sorting Collaborative Robot
-</h3>
-
-
-<img class="project-image"
-src="../assetss/cobot.jpg"
-alt="Waste Sorting Cobot">
-
-
-<p>
-
-Developed a robotics simulation project focused on
-automated waste sorting using collaborative robot
-technology.
-
-The project involved robot simulation using
-<strong>Isaac Sim</strong> and
-<strong>CoppeliaSim</strong>,
-motion planning using
-<strong>ROS2 and MoveIt</strong>,
-and exploring automation solutions for sustainable
-manufacturing.
-
-</p>
-
-
-<div class="project-tags">
-
-<span class="project-tag">
-ROS2
-</span>
-
-<span class="project-tag">
-MoveIt
-</span>
-
-<span class="project-tag">
-Isaac Sim
-</span>
-
-<span class="project-tag">
-Robotics
-</span>
-
-</div>
-
-
-</div>
-
-
-
-
-
-<!-- =========================
-     ETHIOPIAN AIRLINES
-========================= -->
-
-
-<div class="project-card engineering show">
-
-
-<h3>
-<i class="fas fa-plane"></i>
-Ethiopian Airlines Component Maintenance Internship
-</h3>
-
-
-
-<img class="project-image"
-src="../assetss/photo_2026-07-30_11-24-23.jpg"
-alt="Ethiopian Airlines Engineering Internship">
-
-
-
-<p>
-
-Completed an engineering internship at
-<strong>Ethiopian Airlines Component Maintenance Shop</strong>,
-contributing to aircraft component analysis and
-reverse engineering activities.
-
-Applied CAD modelling, measurement techniques,
-engineering drawings, and manufacturing considerations
-to support component evaluation and improvement.
-
-</p>
-
-
-<div class="project-tags">
-
-<span class="project-tag">
-Aerospace Engineering
-</span>
-
-<span class="project-tag">
-Reverse Engineering
-</span>
-
-<span class="project-tag">
-CAD
-</span>
-
-</div>
-
-
-</div>
-
-
-
-
-<!-- =========================
-     ZELAKI
-========================= -->
-
-
-<div class="project-card sustainability engineering show">
-
-
-<h3>
-<i class="fas fa-recycle"></i>
-Zelaki Recycling & Sustainable Manufacturing Project
-</h3>
-
-
-<p>
-
-Led mechanical design and development activities
-for the Zelaki sustainability initiative,
-focused on plastic recycling solutions.
-
-The project was developed in collaboration with
-<strong>Arizona State University</strong> and
-<strong>University of Gondar</strong>,
-promoting circular economy principles and
-environmental solutions in Ethiopia.
-
-</p>
-
-
-<div class="project-tags">
-
-
-<span class="project-tag">
-SolidWorks
-</span>
-
-<span class="project-tag">
-Mechanical Design
-</span>
-
-<span class="project-tag">
-Sustainability
-</span>
-
-
-</div>
-
-
-</div>
-<!-- =========================
-     ABUGIDA ROBOTICS
-========================= -->
-
-
-<div class="project-card robotics engineering show">
-
-
-<h3>
-<i class="fas fa-microchip"></i>
-Abugida Robotics Internship
-</h3>
-
-
-<img class="project-image"
-src="../assetss/Abugida.jpg"
-alt="Abugida Robotics Internship">
-
-
-<p>
-
-Completed a robotics internship at
-<strong>Abugida Robotics</strong>,
-contributing to robotics and automation projects
-focused on practical technology solutions.
-
-Worked on mechanical design concepts,
-prototyping, and robotics applications aimed at
-creating innovative solutions with social impact.
-
-</p>
-
-
-<div class="project-tags">
-
-<span class="project-tag">
-Robotics
-</span>
-
-<span class="project-tag">
-Automation
-</span>
-
-<span class="project-tag">
-Prototype Design
-</span>
-
-</div>
-
-
-</div>
-
-
-
-
-
-<!-- =========================
- TEMPERATURE CONTROL SYSTEM
-========================= -->
-
-
-<div class="project-card engineering tech show">
-
-
-<h3>
-<i class="fas fa-temperature-half"></i>
-Temperature Controlled Ventilation System
-</h3>
-
-
-<img class="project-image"
-src="../assetss/circuit_image .png"
-alt="Temperature Control System">
-
-
-<p>
-
-Designed and developed an automated ventilation
-system using an
-<strong>Arduino Uno</strong>,
-LM35 temperature sensor, L9110 motor driver,
-and DC fan.
-
-Implemented a PI controller simulation using
-<strong>MATLAB/Simulink</strong>
-to regulate temperature response and improve
-system efficiency.
-
-</p>
-
-
-<div class="project-tags">
-
-<span class="project-tag">
-Arduino
-</span>
-
-<span class="project-tag">
-MATLAB
-</span>
-
-<span class="project-tag">
-Control Systems
-</span>
-
-</div>
-
-
-</div>
-
-
-
-
-
-<!-- =========================
- HVAC
-========================= -->
-
-
-<div class="project-card engineering show">
-
-
-<h3>
-<i class="fas fa-building"></i>
-HVAC System Design
-</h3>
-
-
-<div class="slideshow-container">
-
-
-<div class="slides fade">
-
-<img src="../assetss/photo_2025-04-16_15-32-14.jpg"
-alt="HVAC Load Calculation">
-
-</div>
-
-
-<div class="slides fade">
-
-<img src="../assetss/photo_2025-04-06_11-11-04.jpg"
-alt="HVAC Energy Analysis">
-
-</div>
-
-
-<div class="slides fade">
-
-<img src="../assetss/photo_2025-04-06_14-41-38.jpg"
-alt="HVAC Layout">
-
-</div>
-
-
-
-<a class="prev"
-onclick="plusSlides(-1,this)">
-&#10094;
-</a>
-
-
-<a class="next"
-onclick="plusSlides(1,this)">
-&#10095;
-</a>
-
-
-</div>
-
-
-
-<p>
-
-Designed a Heating, Ventilation, and Air Conditioning
-system for a multi-story building using
-<strong>Carrier HAP software</strong>.
-
-The project involved thermal load calculations,
-equipment selection, HVAC layout design,
-and energy efficiency analysis.
-
-</p>
-
-
-<div class="project-tags">
-
-<span class="project-tag">
-HVAC
-</span>
-
-<span class="project-tag">
-Energy Efficiency
-</span>
-
-<span class="project-tag">
-Building Systems
-</span>
-
-</div>
-
-
-</div>
-
-
-
-
-
-<!-- =========================
- PUMP IMPELLER
-========================= -->
-
-
-<div class="project-card engineering show">
-
-
-<h3>
-<i class="fas fa-gears"></i>
-Centrifugal Pump Impeller Design
-</h3>
-
-
-<div class="slideshow-container">
-
-
-<div class="slides fade">
-
-<img src="../assetss/impeller.jpg"
-alt="Pump Impeller Design">
-
-</div>
-
-
-<div class="slides fade">
-
-<img src="../assetss/impeller 1.jpg"
-alt="Impeller Analysis">
-
-</div>
-
-
-
-<a class="prev"
-onclick="plusSlides(-1,this)">
-&#10094;
-</a>
-
-
-<a class="next"
-onclick="plusSlides(1,this)">
-&#10095;
-</a>
-
-
-</div>
-
-
-<p>
-
-Designed and documented a centrifugal pump impeller
-manufacturing process using
-<strong>SolidWorks</strong> and Blender.
-
-The work included material selection,
-sand casting process planning,
-manufacturing considerations,
-and defect analysis.
-
-</p>
-
-
-<div class="project-tags">
-
-<span class="project-tag">
-SolidWorks
-</span>
-
-<span class="project-tag">
-Manufacturing
-</span>
-
-<span class="project-tag">
-Casting
-</span>
-
-</div>
-
-
-</div>
-
-
-
-
-
-
-<!-- =========================
- HERWELLNESS
-========================= -->
-
-
-<div class="project-card tech show">
-
-
-<h3>
-<i class="fas fa-heart"></i>
-HerWellness Mental Well-being Platform
-</h3>
-
-
-<img class="project-image"
-src="../assetss/Screenshot 2026-07-30 113357.png"
-alt="HerWellness Web Application">
-
-
-<p>
-
-Designed and developed
-<strong>HerWellness</strong>,
-a web application focused on supporting women's
-mental well-being.
-
-The platform provides access to wellness resources,
-community support features, and digital tools
-promoting health awareness and resilience.
-
-</p>
-
-
-<div class="project-tags">
-
-
-<span class="project-tag">
-Web Development
-</span>
-
-
-<span class="project-tag">
-UI/UX
-</span>
-
-
-<span class="project-tag">
-Social Impact
-</span>
-
-
-</div>
-
-
-</div>
-
-
-
-
-
-<!-- =========================
- SPACE SCIENCE
-========================= -->
-
-
-<div class="project-card space show">
-
-
-<h3>
-<i class="fas fa-rocket"></i>
-Space Science & STEM Engagement
-</h3>
-
-
-<p>
-
-My involvement in space science includes:
-
-</p>
-
-
-<ul>
-
-<li>
-Fellow trainee at the
-<strong>Ethiopian Space Science and Geospatial Institute
-(SSGI)</strong>.
-</li>
-
-
-<li>
-Active member of the
-<strong>Ethiopian Space Science Society (ESSS)</strong>.
-</li>
-
-
-<li>
-Presented a youth session on
-<em>Dark Matter in Dwarf Galaxies</em>
-during the ESSS General Assembly.
-</li>
-
-
-<li>
-Participated as a node for international astronomy
-outreach events promoting space awareness.
-</li>
-
-
-</ul>
-
-
-<div class="project-tags">
-
-
-<span class="project-tag">
-Astronomy
-</span>
-
-
-<span class="project-tag">
-Space Outreach
-</span>
-
-
-<span class="project-tag">
-STEM
-</span>
-
-
-</div>
-
-
-</div>
-
-
-
-
-
-<!-- =========================
- UNESCO HACKATHON
-========================= -->
-
-
-<div class="project-card tech show">
-
-
-<h3>
-<i class="fas fa-code"></i>
-UNESCO Hackathon - Fake News Quiz Platform
-</h3>
-
-
-<p>
-
-Developed a digital solution concept addressing
-misinformation challenges through interactive
-learning and awareness tools.
-
-The project combined technology, education,
-and social impact to promote digital literacy.
-
-</p>
-
-
-<div class="project-tags">
-
-
-<span class="project-tag">
-Web Development
-</span>
-
-
-<span class="project-tag">
-Innovation
-</span>
-
-
-<span class="project-tag">
-Digital Literacy
-</span>
-
-
-</div>
-
-
-</div>
-
-
-
-
-
-<!-- =========================
- LEADERSHIP
-========================= -->
-
-
-<div class="project-card leadership show">
-
-
-<h3>
-<i class="fas fa-users"></i>
-Leadership & STEM Community Engagement
-</h3>
-
-
-<ul>
-
-
-<li>
-Managing Director of the
-<strong>Ethiopian Space Science Society Book Club</strong>.
-</li>
-
-
-<li>
-Executive member of
-<strong>MiNT (Mechanical Initiative)</strong>
-at Addis Ababa University.
-</li>
-
-
-<li>
-President of the
-<strong>School of Tomorrow Space Science Club</strong>
-(2022-2023).
-</li>
-
-
-<li>
-STEM advocate supporting youth engagement,
-innovation activities, and knowledge sharing.
-</li>
-
-
-</ul>
-
-
-
-<div class="project-tags">
-
-
-<span class="project-tag">
-Leadership
-</span>
-
-
-<span class="project-tag">
-STEM Advocacy
-</span>
-
-
-<span class="project-tag">
-Community
-</span>
-
-
-</div>
-
-
-</div>
-
-
-
-
-</div>
+<main class="container">
+
+<!-- PAGE HEADER -->
+<section class="page-hero fade-up">
+  <p class="eyebrow">Portfolio</p>
+  <h1>Engineering Projects &amp; <span>Technical Portfolio</span></h1>
+  <p>A collection of my engineering designs, robotics research, sustainability initiatives, software projects, and STEM engagement activities.</p>
+  <div class="hero-stats">
+    <div class="stat"><b data-count="14">14</b><span>Projects</span></div>
+    <div class="stat"><b data-count="10">10</b><span>Engineering builds</span></div>
+    <div class="stat"><b data-count="3">3</b><span>Software projects</span></div>
+  </div>
+</section>
+
+
+<section class="plain">
+
+  <!-- SPOTLIGHT CAROUSEL -->
+  <div class="spotlight reveal" id="spotlight" aria-roledescription="carousel" aria-label="Featured projects">
+    <div class="spot-track">
+      <article class="spot-slide" data-target="#p-cobot">
+        <div class="spot-media"><img src="../assetss/cobot.jpg" alt="Waste Sorting Cobot"></div>
+        <div class="spot-body">
+          <span class="ribbon"><i class="fa-solid fa-star"></i> Featured · 01</span>
+          <h3>Waste Sorting Collaborative Robot</h3>
+          <p>Collaborative robots sorting waste for sustainable manufacturing, from simulation in Isaac Sim and CoppeliaSim to a Franka Emika Panda at SIGMA Clermont.</p>
+          <ul class="highlights-list">
+            <li><i class="fa-solid fa-check"></i><span>Motion planning with <strong>ROS2 and MoveIt</strong></span></li>
+            <li><i class="fa-solid fa-check"></i><span>Real robot: <strong>Franka Emika Panda</strong></span></li>
+          </ul>
+          <button class="btn primary" data-spot-open>Explore project <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </article>
+      <article class="spot-slide" data-target="#p-ur3e">
+        <div class="spot-media"><div class="cover"><i class="fas fa-industry"></i></div></div>
+        <div class="spot-body">
+          <span class="ribbon"><i class="fa-solid fa-star"></i> Featured · 02</span>
+          <h3>Dual UR3e Collaborative Robot Cell</h3>
+          <p>Two UR3e cobots in RoboDK doing pick-and-place, with an ESP32-CAM and OpenCV reading each cube's colour and orientation.</p>
+          <ul class="highlights-list">
+            <li><i class="fa-solid fa-check"></i><span>Camera detection with <strong>Python and OpenCV</strong></span></li>
+            <li><i class="fa-solid fa-check"></i><span>Conveyor built for <strong>a third of the market price</strong></span></li>
+          </ul>
+          <button class="btn primary" data-spot-open>Explore project <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </article>
+      <article class="spot-slide" data-target="#p-cezeri">
+        <div class="spot-media"><div class="cover alt"><i class="fas fa-universal-access"></i></div></div>
+        <div class="spot-body">
+          <span class="ribbon"><i class="fa-solid fa-medal"></i> Award · 03</span>
+          <h3>TactiRamp &amp; OmniGrip</h3>
+          <p>A modular accessibility solution, runner-up (Silver Award) in the CezeriFest 2026 design and 3D printing competition.</p>
+          <ul class="highlights-list">
+            <li><i class="fa-solid fa-check"></i><span><em>Design for Better Cities</em> category</span></li>
+            <li><i class="fa-solid fa-check"></i><span>Recognised by <strong>AAU's College of Technology and Built Environment</strong></span></li>
+          </ul>
+          <button class="btn primary" data-spot-open>Explore project <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </article>
+    </div>
+    <button class="spot-nav prev" aria-label="Previous featured project"><i class="fa-solid fa-chevron-left"></i></button>
+    <button class="spot-nav next" aria-label="Next featured project"><i class="fa-solid fa-chevron-right"></i></button>
+    <div class="spot-dots" role="tablist"></div>
+    <div class="spot-progress"><span></span></div>
+  </div>
+
+
+  <!-- FILTERS + SEARCH + VIEW -->
+  <div class="toolbar project-toolbar reveal">
+    <div class="toolbar-row">
+      <div class="chips" role="group" aria-label="Filter projects">
+        <button class="chip filter-btn active" data-filter="all"><i class="fa-solid fa-border-all"></i> All <span class="count"></span></button>
+        <button class="chip filter-btn" data-filter="engineering"><i class="fa-solid fa-gears"></i> Engineering <span class="count"></span></button>
+        <button class="chip filter-btn" data-filter="robotics"><i class="fa-solid fa-robot"></i> Robotics &amp; AI <span class="count"></span></button>
+        <button class="chip filter-btn" data-filter="space"><i class="fa-solid fa-rocket"></i> Space <span class="count"></span></button>
+        <button class="chip filter-btn" data-filter="sustainability"><i class="fa-solid fa-seedling"></i> Sustainability <span class="count"></span></button>
+        <button class="chip filter-btn" data-filter="tech"><i class="fa-solid fa-code"></i> Software <span class="count"></span></button>
+        <button class="chip filter-btn" data-filter="leadership"><i class="fa-solid fa-users"></i> Leadership <span class="count"></span></button>
+      </div>
+    </div>
+    <div class="toolbar-row">
+      <label class="search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="search" id="projectSearch" placeholder="Search projects, tools…  (press /)" aria-label="Search projects">
+      </label>
+      <div class="tool-actions">
+        <button class="chip ghost" id="toolToggle" aria-expanded="false"><i class="fa-solid fa-screwdriver-wrench"></i> Filter by tool</button>
+        <button class="chip ghost" id="randomProject" title="Open a random project"><i class="fa-solid fa-dice"></i> Surprise me</button>
+        <div class="view-toggle" role="group" aria-label="Layout">
+          <button class="icon-btn small active" data-view="grid" aria-label="Grid view" title="Grid view"><i class="fa-solid fa-table-cells-large"></i></button>
+          <button class="icon-btn small" data-view="list" aria-label="List view" title="List view"><i class="fa-solid fa-list"></i></button>
+        </div>
+      </div>
+    </div>
+    <div class="tool-cloud" id="toolCloud" hidden></div>
+    <p class="result-line" id="resultLine" aria-live="polite"></p>
+  </div>
+
+
+  <div class="projects" id="projectGrid">
+
+    <!-- WASTE SORTING COBOT -->
+    <article class="project-card robotics engineering wide" id="p-cobot" data-date="Mar – Jun 2026">
+      <div class="media">
+        <img src="../assetss/cobot.jpg" alt="Waste Sorting Cobot">
+        <div class="cat-chips"><span class="cat-chip">Robotics</span><span class="cat-chip">Engineering</span></div>
+        <div class="overlay"><button class="btn primary small" data-open>Full view <i class="fa-solid fa-expand"></i></button></div>
+      </div>
+      <div class="body">
+        <h3><i class="fas fa-robot"></i> Waste Sorting Collaborative Robot</h3>
+        <p class="summary">Collaborative-robot waste sorting: simulated in Isaac Sim and CoppeliaSim, planned with ROS2 and MoveIt, and built around a Franka Emika Panda.</p>
+        <div class="project-tags"><span class="project-tag">ROS2</span><span class="project-tag">MoveIt</span><span class="project-tag">Isaac Sim</span><span class="project-tag">CoppeliaSim</span><span class="project-tag">Franka Emika Panda</span></div>
+        <div class="card-foot"><span class="project-tag">SIGMA Clermont · 2026</span><span class="foot-actions"><button class="more-btn" data-expand aria-expanded="false">View more <i class="fa-solid fa-chevron-down"></i></button><button class="icon-btn small" data-open aria-label="Open full view" title="Full view"><i class="fa-solid fa-expand"></i></button></span></div>
+      </div>
+      <div class="details">
+        <p>Developed a robotics simulation project focused on automated waste sorting using collaborative robot technology.</p>
+        <p>The project involved robot simulation using <strong>Isaac Sim</strong> and <strong>CoppeliaSim</strong>, motion planning using <strong>ROS2 and MoveIt</strong>, and exploring automation solutions for sustainable manufacturing.</p>
+        <p>From March to June 2026, during my exchange at SIGMA Clermont, I worked on a collaborative robot waste-sorting system using a <strong>Franka Emika Panda</strong> robot.</p>
+      </div>
+    </article>
+
+    <!-- ETHIOPIAN AIRLINES -->
+    <article class="project-card engineering wide" id="p-eal" data-date="Feb – Mar 2026">
+      <div class="media">
+        <img src="../assetss/photo_2026-07-30_11-24-23.jpg" alt="Ethiopian Airlines Engineering Internship">
+        <div class="cat-chips"><span class="cat-chip">Engineering</span><span class="cat-chip">Aerospace</span></div>
+        <div class="overlay"><button class="btn primary small" data-open>Full view <i class="fa-solid fa-expand"></i></button></div>
+      </div>
+      <div class="body">
+        <h3><i class="fas fa-plane"></i> Ethiopian Airlines Component Maintenance Internship</h3>
+        <p class="summary">Engineering internship at the Ethiopian Airlines Component Maintenance Shop, contributing to aircraft component analysis and reverse engineering.</p>
+        <div class="project-tags"><span class="project-tag">Aerospace Engineering</span><span class="project-tag">Reverse Engineering</span><span class="project-tag">CAD</span></div>
+        <div class="card-foot"><span class="project-tag">Internship</span><span class="foot-actions"><button class="more-btn" data-expand aria-expanded="false">View more <i class="fa-solid fa-chevron-down"></i></button><button class="icon-btn small" data-open aria-label="Open full view" title="Full view"><i class="fa-solid fa-expand"></i></button></span></div>
+      </div>
+      <div class="details">
+        <p>Completed an engineering internship at <strong>Ethiopian Airlines Component Maintenance Shop</strong>, contributing to aircraft component analysis and reverse engineering activities.</p>
+        <p>Applied CAD modelling, measurement techniques, engineering drawings, and manufacturing considerations to support component evaluation and improvement.</p>
+      </div>
+    </article>
+
+    <!-- DUAL UR3e CELL -->
+    <article class="project-card robotics engineering wide" id="p-ur3e" data-date="Jun – Sep 2026">
+      <div class="media">
+        <div class="cover"><i class="fas fa-industry"></i></div>
+        <div class="cat-chips"><span class="cat-chip">Robotics</span><span class="cat-chip">Automation</span></div>
+        <div class="overlay"><button class="btn primary small" data-open>Full view <i class="fa-solid fa-expand"></i></button></div>
+      </div>
+      <div class="body">
+        <h3><i class="fas fa-robot"></i> Dual UR3e Collaborative Robot Cell</h3>
+        <p class="summary">A dual-UR3e pick-and-place cell in RoboDK, with camera-based cube detection and a low-cost conveyor built for real.</p>
+        <div class="project-tags"><span class="project-tag">RoboDK 6.0</span><span class="project-tag">UR3e</span><span class="project-tag">OpenCV</span><span class="project-tag">ESP32-CAM</span><span class="project-tag">SolidWorks</span><span class="project-tag">3D printing</span></div>
+        <div class="card-foot"><span class="project-tag">AAU internship · 2026</span><span class="foot-actions"><button class="more-btn" data-expand aria-expanded="false">View more <i class="fa-solid fa-chevron-down"></i></button><button class="icon-btn small" data-open aria-label="Open full view" title="Full view"><i class="fa-solid fa-expand"></i></button></span></div>
+      </div>
+      <div class="details">
+        <p>During my internship in <strong>collaborative robot programming and automation</strong> at Addis Ababa University (June to September 2026), I developed a dual-robot simulation environment in <strong>RoboDK 6.0</strong> with two <strong>UR3e</strong> collaborative robots, conveyors, worktables and pick-and-place operations.</p>
+        <p>I integrated an <strong>ESP32-CAM</strong> with <strong>Python and OpenCV</strong> to detect each cube's colour and orientation, and used an <strong>Arduino Mega</strong> with ultrasonic sensing to detect items on the conveyor.</p>
+        <p>I also designed the conveyor in <strong>SolidWorks</strong> and fabricated it, including a <strong>3D-printed prototype</strong>, for about a third of the market price.</p>
+      </div>
+    </article>
+
+    <!-- CEZERIFEST -->
+    <article class="project-card engineering sustainability" id="p-cezeri" data-date="Nov 2026" data-status="award">
+      <div class="media">
+        <div class="cover alt"><i class="fas fa-universal-access"></i></div>
+        <div class="cat-chips"><span class="cat-chip">Design</span><span class="cat-chip">Award</span></div>
+        <div class="overlay"><button class="btn primary small" data-open>Full view <i class="fa-solid fa-expand"></i></button></div>
+      </div>
+      <div class="body">
+        <h3><i class="fas fa-medal"></i> TactiRamp &amp; OmniGrip</h3>
+        <p class="summary">A modular accessibility solution that was runner-up (Silver Award) in the CezeriFest 2026 design and 3D printing competition.</p>
+        <div class="project-tags"><span class="project-tag">Accessibility</span><span class="project-tag">Product Design</span><span class="project-tag">CezeriFest 2026</span></div>
+        <div class="card-foot"><span class="project-tag">Silver Award</span><span class="foot-actions"><button class="more-btn" data-expand aria-expanded="false">View more <i class="fa-solid fa-chevron-down"></i></button><button class="icon-btn small" data-open aria-label="Open full view" title="Full view"><i class="fa-solid fa-expand"></i></button></span></div>
+      </div>
+      <div class="details">
+        <p><strong>TactiRamp &amp; OmniGrip</strong> is a modular accessibility solution developed for the <em>Design for Better Cities</em> category of <strong>CezeriFest 2026</strong>, organised by TİKA (Turkish Cooperation and Coordination Agency).</p>
+        <p>It won the <strong>Silver Award (second place)</strong> in November 2026, and Addis Ababa University's College of Technology and Built Environment awarded me a Certificate of Recognition for outstanding representation at the festival.</p>
+        <p><a class="card-link" href="https://lnkd.in/p/eez8_tJF" target="_blank" rel="noopener">LinkedIn post <i class="fa-solid fa-arrow-up-right-from-square"></i></a> &nbsp; <a class="card-link" href="https://lnkd.in/p/dg6p-3mu" target="_blank" rel="noopener">More <i class="fa-solid fa-arrow-up-right-from-square"></i></a> &nbsp; <a class="card-link" href="https://lnkd.in/p/d6xNWysv" target="_blank" rel="noopener">More <i class="fa-solid fa-arrow-up-right-from-square"></i></a></p>
+      </div>
+    </article>
+
+    <!-- ZELAKI -->
+    <article class="project-card sustainability engineering" id="p-zelaki" data-date="Jan 2024 – present" data-status="ongoing">
+      <div class="media">
+        <div class="cover"><i class="fas fa-recycle"></i></div>
+        <div class="cat-chips"><span class="cat-chip">Sustainability</span><span class="cat-chip">Engineering</span></div>
+        <div class="overlay"><button class="btn primary small" data-open>Full view <i class="fa-solid fa-expand"></i></button></div>
+      </div>
+      <div class="body">
+        <h3><i class="fas fa-recycle"></i> Zelaki Recycling &amp; Sustainable Manufacturing Project</h3>
+        <p class="summary">Led mechanical design for the Zelaki plastic-recycling initiative with Arizona State University and the University of Gondar.</p>
+        <div class="project-tags"><span class="project-tag">SolidWorks</span><span class="project-tag">Mechanical Design</span><span class="project-tag">Sustainability</span></div>
+        <div class="card-foot"><span class="project-tag">Jan 2024 – present</span><span class="foot-actions"><button class="more-btn" data-expand aria-expanded="false">View more <i class="fa-solid fa-chevron-down"></i></button><button class="icon-btn small" data-open aria-label="Open full view" title="Full view"><i class="fa-solid fa-expand"></i></button></span></div>
+      </div>
+      <div class="details">
+        <p>Led mechanical design and development activities for the Zelaki sustainability initiative, focused on plastic recycling solutions.</p>
+        <p>The project was developed in collaboration with <strong>Arizona State University</strong> and <strong>University of Gondar</strong>, promoting circular economy principles and environmental solutions in Ethiopia.</p>
+        <p>It connects plastic waste management with local manufacturing and community-based innovation. I have contributed since January 2024.</p>
+      </div>
+    </article>
+
+    <!-- BIOLOOP -->
+    <article class="project-card sustainability engineering" id="p-bioloop" data-date="Sep 2026 – present" data-status="ongoing">
+      <div class="media">
+        <div class="cover alt"><i class="fas fa-fire-burner"></i></div>
+        <div class="cat-chips"><span class="cat-chip">Sustainability</span><span class="cat-chip">Energy</span></div>
+        <div class="overlay"><button class="btn primary small" data-open>Full view <i class="fa-solid fa-expand"></i></button></div>
+      </div>
+      <div class="body">
+        <h3><i class="fas fa-leaf"></i> BIOLOOP Low-Cost Biogas Cooking System</h3>
+        <p class="summary">An ongoing project developing a low-cost biogas cooking system.</p>
+        <div class="project-tags"><span class="project-tag">Biogas</span><span class="project-tag">Clean Cooking</span><span class="project-tag">Sustainability</span></div>
+        <div class="card-foot"><span class="project-tag">Sep 2026 – present</span><span class="foot-actions"><button class="more-btn" data-expand aria-expanded="false">View more <i class="fa-solid fa-chevron-down"></i></button><button class="icon-btn small" data-open aria-label="Open full view" title="Full view"><i class="fa-solid fa-expand"></i></button></span></div>
+      </div>
+      <div class="details">
+        <p><strong>BIOLOOP</strong> is an ongoing project, started in September 2026, to develop a low-cost biogas cooking system.</p>
+      </div>
+    </article>
+
+    <!-- ABUGIDA ROBOTICS -->
+    <article class="project-card robotics engineering" id="p-abugida" data-date="Jul 2025 – present" data-status="ongoing">
+      <div class="media">
+        <img src="../assetss/Abugida.jpg" alt="Abugida Robotics Internship">
+        <div class="cat-chips"><span class="cat-chip">Robotics</span></div>
+        <div class="overlay"><button class="btn primary small" data-open>Full view <i class="fa-solid fa-expand"></i></button></div>
+      </div>
+      <div class="body">
+        <h3><i class="fas fa-microchip"></i> Abugida Robotics Internship</h3>
+        <p class="summary">Robotics internship contributing to automation projects, mechanical design concepts and prototyping with social impact.</p>
+        <div class="project-tags"><span class="project-tag">Robotics</span><span class="project-tag">Automation</span><span class="project-tag">Prototype Design</span></div>
+        <div class="card-foot"><span class="project-tag">Internship</span><span class="foot-actions"><button class="more-btn" data-expand aria-expanded="false">View more <i class="fa-solid fa-chevron-down"></i></button><button class="icon-btn small" data-open aria-label="Open full view" title="Full view"><i class="fa-solid fa-expand"></i></button></span></div>
+      </div>
+      <div class="details">
+        <p>Completed a robotics internship at <strong>Abugida Robotics</strong>, contributing to robotics and automation projects focused on practical technology solutions.</p>
+        <p>Worked on mechanical design concepts, prototyping, and robotics applications aimed at creating innovative solutions with social impact.</p>
+      </div>
+    </article>
+
+    <!-- TEMPERATURE CONTROL SYSTEM -->
+    <article class="project-card engineering tech" id="p-temp">
+      <div class="media">
+        <img src="../assetss/circuit_image .png" alt="Temperature Control System">
+        <div class="cat-chips"><span class="cat-chip">Engineering</span><span class="cat-chip">Control</span></div>
+        <div class="overlay"><button class="btn primary small" data-open>Full view <i class="fa-solid fa-expand"></i></button></div>
+      </div>
+      <div class="body">
+        <h3><i class="fas fa-temperature-half"></i> Temperature Controlled Ventilation System</h3>
+        <p class="summary">Automated ventilation with an Arduino Uno, LM35 sensor and DC fan, with a PI controller simulated in MATLAB/Simulink.</p>
+        <div class="project-tags"><span class="project-tag">Arduino</span><span class="project-tag">MATLAB</span><span class="project-tag">Control Systems</span></div>
+        <div class="card-foot"><span class="project-tag">Mechatronics</span><span class="foot-actions"><button class="more-btn" data-expand aria-expanded="false">View more <i class="fa-solid fa-chevron-down"></i></button><button class="icon-btn small" data-open aria-label="Open full view" title="Full view"><i class="fa-solid fa-expand"></i></button></span></div>
+      </div>
+      <div class="details">
+        <p>Designed and developed an automated ventilation system using an <strong>Arduino Uno</strong>, LM35 temperature sensor, L9110 motor driver, and DC fan.</p>
+        <p>Implemented a PI controller simulation using <strong>MATLAB/Simulink</strong> to regulate temperature response and improve system efficiency.</p>
+      </div>
+    </article>
+
+    <!-- HVAC -->
+    <article class="project-card engineering wide" id="p-hvac">
+      <div class="media">
+        <div class="slideshow-container">
+          <div class="slides"><img src="../assetss/photo_2025-04-16_15-32-14.jpg" alt="HVAC Load Calculation"></div>
+          <div class="slides"><img src="../assetss/photo_2025-04-06_11-11-04.jpg" alt="HVAC Energy Analysis"></div>
+          <div class="slides"><img src="../assetss/photo_2025-04-06_14-41-38.jpg" alt="HVAC Layout"></div>
+          <button class="prev" aria-label="Previous image">&#10094;</button>
+          <button class="next" aria-label="Next image">&#10095;</button>
+        </div>
+        <div class="cat-chips"><span class="cat-chip">Engineering</span><span class="cat-chip">Energy</span></div>
+      </div>
+      <div class="body">
+        <h3><i class="fas fa-building"></i> HVAC System Design</h3>
+        <p class="summary">HVAC design for a multi-story building in Carrier HAP: thermal loads, equipment selection, layout and energy efficiency.</p>
+        <div class="project-tags"><span class="project-tag">HVAC</span><span class="project-tag">Energy Efficiency</span><span class="project-tag">Building Systems</span></div>
+        <div class="card-foot"><span class="project-tag">3 images</span><span class="foot-actions"><button class="more-btn" data-expand aria-expanded="false">View more <i class="fa-solid fa-chevron-down"></i></button><button class="icon-btn small" data-open aria-label="Open full view" title="Full view"><i class="fa-solid fa-expand"></i></button></span></div>
+      </div>
+      <div class="details">
+        <p>Designed a Heating, Ventilation, and Air Conditioning system for a multi-story building using <strong>Carrier HAP software</strong>.</p>
+        <p>The project involved thermal load calculations, equipment selection, HVAC layout design, and energy efficiency analysis.</p>
+      </div>
+    </article>
+
+    <!-- PUMP IMPELLER -->
+    <article class="project-card engineering" id="p-impeller">
+      <div class="media">
+        <div class="slideshow-container">
+          <div class="slides"><img src="../assetss/impeller.jpg" alt="Pump Impeller Design"></div>
+          <div class="slides"><img src="../assetss/impeller 1.jpg" alt="Impeller Analysis"></div>
+          <button class="prev" aria-label="Previous image">&#10094;</button>
+          <button class="next" aria-label="Next image">&#10095;</button>
+        </div>
+        <div class="cat-chips"><span class="cat-chip">Manufacturing</span></div>
+      </div>
+      <div class="body">
+        <h3><i class="fas fa-gears"></i> Centrifugal Pump Impeller Design</h3>
+        <p class="summary">Impeller designed in SolidWorks and Blender, with material selection, sand-casting process planning and defect analysis.</p>
+        <div class="project-tags"><span class="project-tag">SolidWorks</span><span class="project-tag">Manufacturing</span><span class="project-tag">Casting</span></div>
+        <div class="card-foot"><span class="project-tag">2 images</span><span class="foot-actions"><button class="more-btn" data-expand aria-expanded="false">View more <i class="fa-solid fa-chevron-down"></i></button><button class="icon-btn small" data-open aria-label="Open full view" title="Full view"><i class="fa-solid fa-expand"></i></button></span></div>
+      </div>
+      <div class="details">
+        <p>Designed and documented a centrifugal pump impeller manufacturing process using <strong>SolidWorks</strong> and Blender.</p>
+        <p>The work included material selection, sand casting process planning, manufacturing considerations, and defect analysis.</p>
+      </div>
+    </article>
+
+    <!-- HERWELLNESS -->
+    <article class="project-card tech" id="p-herwellness">
+      <div class="media">
+        <img src="../assetss/Screenshot 2026-07-30 113357.png" alt="HerWellness Web Application">
+        <div class="cat-chips"><span class="cat-chip">Software</span></div>
+        <div class="overlay"><button class="btn primary small" data-open>Full view <i class="fa-solid fa-expand"></i></button></div>
+      </div>
+      <div class="body">
+        <h3><i class="fas fa-heart"></i> HerWellness Mental Well-being Platform</h3>
+        <p class="summary">A web application supporting women's mental well-being with resources, community support and health-awareness tools.</p>
+        <div class="project-tags"><span class="project-tag">Web Development</span><span class="project-tag">UI/UX</span><span class="project-tag">Social Impact</span></div>
+        <div class="card-foot"><span class="project-tag">Web app</span><span class="foot-actions"><button class="more-btn" data-expand aria-expanded="false">View more <i class="fa-solid fa-chevron-down"></i></button><button class="icon-btn small" data-open aria-label="Open full view" title="Full view"><i class="fa-solid fa-expand"></i></button></span></div>
+      </div>
+      <div class="details">
+        <p>Designed and developed <strong>HerWellness</strong>, a web application focused on supporting women's mental well-being.</p>
+        <p>The platform provides access to wellness resources, community support features, and digital tools promoting health awareness and resilience.</p>
+      </div>
+    </article>
+
+    <!-- SPACE SCIENCE -->
+    <article class="project-card space" id="p-space">
+      <div class="media">
+        <div class="cover alt"><i class="fas fa-rocket"></i></div>
+        <div class="cat-chips"><span class="cat-chip">Space</span><span class="cat-chip">STEM</span></div>
+        <div class="overlay"><button class="btn primary small" data-open>Full view <i class="fa-solid fa-expand"></i></button></div>
+      </div>
+      <div class="body">
+        <h3><i class="fas fa-rocket"></i> Space Science &amp; STEM Engagement</h3>
+        <p class="summary">SSGI fellow trainee, ESSS member and speaker on dark matter in dwarf galaxies, plus international astronomy outreach.</p>
+        <div class="project-tags"><span class="project-tag">Astronomy</span><span class="project-tag">Space Outreach</span><span class="project-tag">STEM</span></div>
+        <div class="card-foot"><span class="project-tag">4 highlights</span><span class="foot-actions"><button class="more-btn" data-expand aria-expanded="false">View more <i class="fa-solid fa-chevron-down"></i></button><button class="icon-btn small" data-open aria-label="Open full view" title="Full view"><i class="fa-solid fa-expand"></i></button></span></div>
+      </div>
+      <div class="details">
+        <p>My involvement in space science includes:</p>
+        <ul>
+          <li>Fellow trainee at the <strong>Ethiopian Space Science and Geospatial Institute (SSGI)</strong>.</li>
+          <li>Active member of the <strong>Ethiopian Space Science Society (ESSS)</strong>.</li>
+          <li>Presented a youth session on <em>Dark Matter in Dwarf Galaxies</em> during the ESSS General Assembly.</li>
+          <li>Participated as a node for international astronomy outreach events promoting space awareness.</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- UNESCO HACKATHON -->
+    <article class="project-card tech" id="p-unesco">
+      <div class="media">
+        <div class="cover"><i class="fas fa-code"></i></div>
+        <div class="cat-chips"><span class="cat-chip">Software</span><span class="cat-chip">Hackathon</span></div>
+        <div class="overlay"><button class="btn primary small" data-open>Full view <i class="fa-solid fa-expand"></i></button></div>
+      </div>
+      <div class="body">
+        <h3><i class="fas fa-code"></i> UNESCO Hackathon - Fake News Quiz Platform</h3>
+        <p class="summary">A digital solution against misinformation through interactive learning and awareness tools for digital literacy.</p>
+        <div class="project-tags"><span class="project-tag">Web Development</span><span class="project-tag">Innovation</span><span class="project-tag">Digital Literacy</span></div>
+        <div class="card-foot"><span class="project-tag">Hackathon</span><span class="foot-actions"><button class="more-btn" data-expand aria-expanded="false">View more <i class="fa-solid fa-chevron-down"></i></button><button class="icon-btn small" data-open aria-label="Open full view" title="Full view"><i class="fa-solid fa-expand"></i></button></span></div>
+      </div>
+      <div class="details">
+        <p>Developed a digital solution concept addressing misinformation challenges through interactive learning and awareness tools.</p>
+        <p>The project combined technology, education, and social impact to promote digital literacy.</p>
+      </div>
+    </article>
+
+    <!-- LEADERSHIP -->
+    <article class="project-card leadership wide" id="p-leadership" data-status="ongoing">
+      <div class="media">
+        <div class="cover alt"><i class="fas fa-users"></i></div>
+        <div class="cat-chips"><span class="cat-chip">Leadership</span><span class="cat-chip">Community</span></div>
+        <div class="overlay"><button class="btn primary small" data-open>Full view <i class="fa-solid fa-expand"></i></button></div>
+      </div>
+      <div class="body">
+        <h3><i class="fas fa-users"></i> Leadership &amp; STEM Community Engagement</h3>
+        <p class="summary">Managing Director of the ESSS Book Club, MiNT executive member, ESME media and events, and former President of the School of Tomorrow Space Science Club.</p>
+        <div class="project-tags"><span class="project-tag">Leadership</span><span class="project-tag">STEM Advocacy</span><span class="project-tag">Community</span></div>
+        <div class="card-foot"><span class="project-tag">5 roles</span><span class="foot-actions"><button class="more-btn" data-expand aria-expanded="false">View more <i class="fa-solid fa-chevron-down"></i></button><button class="icon-btn small" data-open aria-label="Open full view" title="Full view"><i class="fa-solid fa-expand"></i></button></span></div>
+      </div>
+      <div class="details">
+        <ul>
+          <li>Managing Director of the <strong>Ethiopian Space Science Society Book Club</strong>.</li>
+          <li>Executive member of <strong>MiNT (Mechanical Interactive Club)</strong> at Addis Ababa University, organising student engagement activities, engineering workshops and STEM events.</li>
+          <li>Media management and event coordination for the <strong>Ethiopian Society of Mechanical Engineers (ESME)</strong>.</li>
+          <li>President of the <strong>School of Tomorrow Space Science Club</strong> (2022-2023).</li>
+          <li>STEM advocate supporting youth engagement, innovation activities, and knowledge sharing.</li>
+        </ul>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="empty-state" id="projectsEmpty">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <p>No projects match that search. Try another word or pick "All".</p>
+  </div>
 
 </section>
 
 </main>
 
-
-
-
-
+<!-- Footer -->
 <footer>
-
-<p>
-&copy; 2026 Mistiremariam Girma. All rights reserved.
-</p>
-
-
+  <div class="footer-grid">
+    <div>
+      <h4>Mistiremariam Girma</h4>
+      <p>Mechanical Engineering student at Addis Ababa University, designing intelligent systems for a sustainable future.</p>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/mistiremariam-girma-91875a18a/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://github.com/mistiremariam" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="mailto:mistiremariamgirma@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="../about/about.html">About</a></li>
+        <li><a href="../projects/projects.html">Projects</a></li>
+        <li><a href="../certificates/certificates.html">Certificates</a></li>
+        <li><a href="../contact/contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Get in touch</h4>
+      <ul>
+        <li><a href="mailto:mistiremariamgirma@gmail.com">mistiremariamgirma@gmail.com</a></li>
+        <li>Addis Ababa, Ethiopia</li>
+        <li>Open to opportunities</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; <span data-year>2026</span> Mistiremariam Girma | Mechanical Engineering Portfolio</span>
+    <span>Designed and built by Mistiremariam Girma</span>
+  </div>
 </footer>
 
-
-
-
-
-<script>
-
-
-function filterSelection(category){
-
-
-let cards =
-document.getElementsByClassName("project-card");
-
-
-let buttons =
-document.getElementsByClassName("filter-btn");
-
-
-
-for(let btn of buttons){
-
-btn.classList.remove("active");
-
-}
-
-
-
-event.target.classList.add("active");
-
-
-
-for(let card of cards){
-
-
-card.classList.remove("show");
-
-
-
-if(category==="all" ||
-card.classList.contains(category)){
-
-
-card.classList.add("show");
-
-
-}
-
-
-}
-
-
-}
-
-
-
-
-
-function plusSlides(n,element){
-
-
-let container =
-element.closest(".slideshow-container");
-
-
-let slides =
-container.getElementsByClassName("slides");
-
-
-let current =
-Array.from(slides)
-.findIndex(
-slide=>slide.style.display==="block"
-);
-
-
-
-if(current===-1)
-current=0;
-
-
-
-slides[current].style.display="none";
-
-
-let next =
-(current+n+slides.length)%slides.length;
-
-
-slides[next].style.display="block";
-
-
-}
-
-
-
-
-document
-.querySelectorAll(".slideshow-container")
-.forEach(container=>{
-
-
-let slides =
-container.getElementsByClassName("slides");
-
-
-if(slides.length>0){
-
-slides[0].style.display="block";
-
-}
-
-
-});
-
-
-</script>
-
-
-
 </body>
-
 </html>
