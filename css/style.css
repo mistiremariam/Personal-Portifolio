@@ -3319,3 +3319,50 @@ body.dark-mode footer {
     transition: none !important
   }
 }
+/* ---------- Project videos ---------- */
+.project-card .media video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform .9s
+}
+
+.project-card:hover .media video {
+  transform: scale(1.05)
+}
+
+.video-badge {
+  position: absolute;
+  left: 14px;
+  top: 50px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: .74rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: #fff;
+  background: rgba(43, 33, 24, .6);
+  backdrop-filter: blur(6px);
+  padding: 5px 11px;
+  border-radius: 999px;
+  transition: opacity .3s
+}
+
+.project-card:hover .video-badge {
+  opacity: 0
+}
+
+.modal-media.video {
+  height: auto;
+  background: #000
+}
+
+.modal-media.video video {
+  width: 100%;
+  max-height: 70vh;
+  display: block
+}

@@ -134,7 +134,7 @@
     $('.modal-close', modal).focus();
   };
   const closeModal = () => {
-    if (!modal) return; modal.classList.remove('open'); document.body.classList.remove('modal-lock');
+    if (!modal) return; $$('video', modal).forEach(v => v.pause()); modal.classList.remove('open'); document.body.classList.remove('modal-lock');
     setTimeout(() => { if (!modal.classList.contains('open')) $('.modal-content', modal).innerHTML = ''; }, 400);
   };
 
@@ -319,6 +319,22 @@
     };
     cards.forEach(card => $$('[data-expand]', card).forEach(b => b.addEventListener('click', e => { e.stopPropagation(); toggleExpand(card); })));
 
+    /* videos: play a silent preview on hover, show an icon if the file is missing */
+    cards.forEach(card => {
+      const v = $('.media video', card); if (!v) return;
+      const fallback = () => {
+        if (v.classList.contains('video-missing')) return;
+        v.classList.add('video-missing');
+        const c = document.createElement('div'); c.className = 'cover alt';
+        c.innerHTML = '<i class="' + ($('h3 i', card) ? $('h3 i', card).className : 'fa-solid fa-film') + '"></i>';
+        v.replaceWith(c); const b = $('.video-badge', card); if (b) b.remove();
+      };
+      v.addEventListener('error', fallback);
+      if (v.networkState === 3) fallback();
+      card.addEventListener('mouseenter', () => { if (!v.classList.contains('video-missing')) { const p = v.play(); if (p) p.catch(() => {}); } });
+      card.addEventListener('mouseleave', () => { v.pause(); });
+    });
+
     /* cursor glow */
     if (!reduceMotion && window.matchMedia('(hover: hover)').matches) {
       cards.forEach(card => card.addEventListener('mousemove', e => {
@@ -335,7 +351,10 @@
       const media = $('.media', card);
       let mediaHTML = '';
       const slides = media ? $$('.slides img', media) : [];
-      if (slides.length) {
+      const vid = media ? $('video', media) : null;
+      if (vid && !vid.classList.contains('video-missing')) {
+        mediaHTML = `<div class="modal-media video"><video src="${vid.getAttribute('src')}" controls autoplay playsinline aria-label="${vid.getAttribute('aria-label') || ''}"></video></div>`;
+      } else if (slides.length) {
         mediaHTML = '<div class="modal-media"><div class="slideshow-container">' +
           slides.map(im => `<div class="slides"><img src="${im.getAttribute('src') || ''}" alt="${im.alt}"></div>`).join('') +
           '<button class="prev" aria-label="Previous">&#10094;</button><button class="next" aria-label="Next">&#10095;</button></div></div>';
